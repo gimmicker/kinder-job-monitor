@@ -3,19 +3,6 @@
   "changed_count": 0,
   "cheongju": "skipped (해외 접속 차단, PC에서 수집)",
   "detail_errors": 0,
-  "finished_at": "2026-10-31T00:11:53+09:00",
-  "kinder_count": 10,
-  "list_count": 50,
-  "new_count": 0,
-  "pages": 1,
-  "pruned": 0,
-  "started_at": "2026-10-31T00:11:50+09:00",
-  "status": "success"
- },
- {
-  "changed_count": 0,
-  "cheongju": "skipped (해외 접속 차단, PC에서 수집)",
-  "detail_errors": 0,
   "finished_at": "2026-11-02T11:41:53+09:00",
   "kinder_count": 10,
   "list_count": 50,
@@ -1283,6 +1270,16 @@
   "pruned": 0,
   "source": "cheongju",
   "started_at": "2026-12-01T14:07:35+09:00",
+  "status": "success"
+ },
+ {
+  "cj_list_count": 100,
+  "cj_new_count": 2,
+  "finished_at": "2026-12-01T18:00:21+09:00",
+  "merged": 0,
+  "pruned": 0,
+  "source": "cheongju",
+  "started_at": "2026-12-01T18:00:04+09:00",
   "status": "success"
  }
 ]
