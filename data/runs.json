@@ -1,15 +1,5 @@
 [
  {
-  "cheongju": "skipped (해외 접속 차단, PC에서 수집)",
-  "error": "RuntimeError: 요청 실패 https://pool.cbe.go.kr/cbe/na/ntt/selectNttList.do {'bbsId': '1798', 'mi': '11716', 'currPage': 1, 'listCo': 50}: HTTPSConnectionPool(host='pool.cbe.go.kr', port=443): Max retries exceeded with url: /cbe/na/ntt/selectNttList.do?bbsId=1798&mi=11716&currPage=1&listCo=50 (Caused by ConnectTimeoutError(<HTTPSConnection(host='pool.cbe.go.kr', port=443) at 0x7a16fd6e0d70>, 'Connection to pool.cbe.go.kr timed out. (connect timeout=20)'))",
-  "finished_at": "2026-11-17T21:12:18+09:00",
-  "hire_error": "RuntimeError: 요청 실패 https://www.cbe.go.kr/mpool/na/ntt/selectNttList.do {'bbsId': '1091', 'mi': '12127', 'currPage': 1, 'listCo': 50}: HTTPSConnectionPool(host='www.cbe.go.kr', port=443): Max retries exceeded with url: /mpool/na/ntt/selectNttList.do?bbsId=1091&mi=12127&currPage=1&listCo=50 (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.cbe.go.kr', port=443) at 0x7a16fd6e1520>, 'Connection to www.cbe.go.kr timed out. (connect timeout=30)'))",
-  "merged": 0,
-  "pruned": 0,
-  "started_at": "2026-11-17T21:08:37+09:00",
-  "status": "failed"
- },
- {
   "changed_count": 0,
   "cheongju": "skipped (해외 접속 차단, PC에서 수집)",
   "detail_errors": 0,
@@ -1253,6 +1243,21 @@
   "pruned": 0,
   "source": "cheongju",
   "started_at": "2026-12-10T21:06:50+09:00",
+  "status": "success"
+ },
+ {
+  "changed_count": 0,
+  "cheongju": "skipped (해외 접속 차단, PC에서 수집)",
+  "detail_errors": 0,
+  "finished_at": "2026-12-10T21:07:29+09:00",
+  "kinder_count": 27,
+  "kj_list_count": 50,
+  "list_count": 50,
+  "merged": 0,
+  "new_count": 0,
+  "pages": 1,
+  "pruned": 0,
+  "started_at": "2026-12-10T21:07:23+09:00",
   "status": "success"
  }
 ]
