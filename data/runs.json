@@ -1,15 +1,5 @@
 [
  {
-  "cj_list_count": 100,
-  "cj_new_count": 2,
-  "finished_at": "2026-12-01T18:00:21+09:00",
-  "merged": 0,
-  "pruned": 0,
-  "source": "cheongju",
-  "started_at": "2026-12-01T18:00:04+09:00",
-  "status": "success"
- },
- {
   "cheongju": "skipped (해외 접속 차단, PC에서 수집)",
   "error": "RuntimeError: 요청 실패 https://pool.cbe.go.kr/cbe/na/ntt/selectNttList.do {'bbsId': '1798', 'mi': '11716', 'currPage': 1, 'listCo': 50}: HTTPSConnectionPool(host='pool.cbe.go.kr', port=443): Max retries exceeded with url: /cbe/na/ntt/selectNttList.do?bbsId=1798&mi=11716&currPage=1&listCo=50 (Caused by ConnectTimeoutError(<HTTPSConnection(host='pool.cbe.go.kr', port=443) at 0x7d11891cc260>, 'Connection to pool.cbe.go.kr timed out. (connect timeout=20)'))",
   "finished_at": "2026-12-01T18:04:21+09:00",
@@ -1222,6 +1212,15 @@
   "pages": 1,
   "pruned": 0,
   "started_at": "2026-12-23T17:54:16+09:00",
+  "status": "success"
+ },
+ {
+  "cj_list_count": 100,
+  "finished_at": "2026-12-23T17:57:41+09:00",
+  "merged": 0,
+  "pruned": 0,
+  "source": "cheongju",
+  "started_at": "2026-12-23T17:57:38+09:00",
   "status": "success"
  }
 ]
