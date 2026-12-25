@@ -1,15 +1,6 @@
 [
  {
   "cj_list_count": 100,
-  "finished_at": "2026-12-04T20:09:39+09:00",
-  "merged": 0,
-  "pruned": 0,
-  "source": "cheongju",
-  "started_at": "2026-12-04T20:09:34+09:00",
-  "status": "success"
- },
- {
-  "cj_list_count": 100,
   "finished_at": "2026-12-04T20:13:36+09:00",
   "merged": 0,
   "pruned": 0,
@@ -1211,6 +1202,15 @@
   "pruned": 0,
   "source": "cheongju",
   "started_at": "2026-12-25T15:04:57+09:00",
+  "status": "success"
+ },
+ {
+  "cj_list_count": 100,
+  "finished_at": "2026-12-25T15:08:55+09:00",
+  "merged": 0,
+  "pruned": 0,
+  "source": "cheongju",
+  "started_at": "2026-12-25T15:08:51+09:00",
   "status": "success"
  }
 ]
